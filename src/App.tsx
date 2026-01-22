@@ -1,14 +1,19 @@
+import Header from './components/Header'
+import Hero from './components/Hero'
+import HowItWorks from './components/HowItWorks'
+import Benefits from './components/Benefits'
+import Footer from './components/Footer'
+
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100">
-      <div className="text-center px-4">
-        <h1 className="text-6xl font-bold text-gray-900 mb-4">
-          Ideas Farmer
-        </h1>
-        <p className="text-2xl text-gray-700">
-          You have the idea, we have the builders
-        </p>
-      </div>
+    <div className="font-sans antialiased text-gray-900">
+      <Header />
+      <main>
+        <Hero />
+        <HowItWorks />
+        <Benefits />
+        <Footer />
+      </main>
     </div>
   )
 }
