@@ -54,6 +54,11 @@ Plans:
 
 **Dependencies:** Phase 1
 
+**Plans:** 1 plan
+
+Plans:
+- [ ] 02-01-PLAN.md — Build complete marketing landing page with all sections
+
 ---
 
 ### Phase 3: Submission System
