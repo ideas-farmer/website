@@ -1,27 +1,29 @@
+import FarmIcon from './FarmIcon'
+
 const steps = [
   {
     number: '01',
-    title: 'Submit',
+    title: 'Plant Your Idea',
     description: 'Share your SaaS idea with us. Tell us about the problem it solves and who it helps. Takes just 5 minutes.',
-    icon: '💡',
+    iconType: 'seed' as const,
   },
   {
     number: '02',
-    title: 'Evaluate',
+    title: 'We Nurture It',
     description: 'Our team reviews every submission. We look for ideas with real market potential and clear value.',
-    icon: '🔍',
+    iconType: 'water' as const,
   },
   {
     number: '03',
-    title: 'Build',
+    title: 'Watch It Grow',
     description: 'If selected, our developers build your idea into a real product. Design, code, infrastructure — all handled.',
-    icon: '🛠️',
+    iconType: 'sprout' as const,
   },
   {
     number: '04',
-    title: 'Earn',
+    title: 'Reap the Rewards',
     description: 'Once launched, you receive 25% of all revenue. No cap, no expiration. Passive income for life.',
-    icon: '💰',
+    iconType: 'harvest' as const,
   },
 ]
 
@@ -32,14 +34,14 @@ function HowItWorks() {
   }
 
   return (
-    <section id="how-it-works" className="py-24 bg-white">
+    <section id="how-it-works" className="py-24 bg-[var(--bg-cream)]">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            How It Works
+          <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-earth)] mb-4">
+            From Seed to Harvest
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            From idea to income in four simple steps
+          <p className="text-xl text-[var(--farm-brown-light)] max-w-2xl mx-auto">
+            Your farming journey from idea to income in four simple steps
           </p>
         </div>
 
@@ -49,20 +51,22 @@ function HowItWorks() {
               key={step.number}
               className="relative group"
             >
-              {/* Connection line for desktop */}
+              {/* Connection line for desktop - styled as growing vine */}
               {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-12 left-full w-full h-0.5 bg-gradient-to-r from-teal-200 to-transparent z-0" />
+                <div className="hidden lg:block absolute top-12 left-full w-full h-1 bg-gradient-to-r from-[var(--farm-green)] via-[var(--farm-green-dark)] to-transparent z-0 opacity-40 rounded-full" />
               )}
 
-              <div className="relative bg-gray-50 rounded-2xl p-6 hover:bg-teal-50 transition-colors border border-gray-100 hover:border-teal-200">
-                <div className="text-4xl mb-4">{step.icon}</div>
-                <div className="text-sm font-bold text-teal-500 mb-2">
+              <div className="relative bg-white rounded-2xl p-6 hover:bg-green-50 transition-colors border-2 border-[var(--farm-green)]/20 hover:border-[var(--farm-green)]/50 shadow-sm hover:shadow-md">
+                <div className="mb-4">
+                  <FarmIcon type={step.iconType} size={56} />
+                </div>
+                <div className="text-sm font-bold text-[var(--farm-green)] mb-2">
                   STEP {step.number}
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                <h3 className="text-xl font-bold text-[var(--text-earth)] mb-3">
                   {step.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-[var(--text-earth)] opacity-70 leading-relaxed text-sm">
                   {step.description}
                 </p>
               </div>
@@ -73,9 +77,9 @@ function HowItWorks() {
         <div className="text-center mt-16">
           <button
             onClick={scrollToSubmit}
-            className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-4 rounded-full font-semibold transition-colors"
+            className="bg-[var(--farm-brown)] hover:bg-[var(--farm-brown-light)] text-white px-8 py-4 rounded-full font-semibold transition-colors shadow-md hover:shadow-lg"
           >
-            Submit Your Idea
+            Plant Your Idea
           </button>
         </div>
       </div>
