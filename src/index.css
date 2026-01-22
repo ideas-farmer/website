@@ -1,5 +1,23 @@
 @import "tailwindcss";
 
+:root {
+  /* Earthy farm palette */
+  --farm-green: #22c55e;
+  --farm-green-dark: #16a34a;
+  --farm-brown: #92400e;
+  --farm-brown-light: #a16207;
+  --farm-yellow: #fbbf24;
+  --farm-sky: #0ea5e9;
+  --farm-teal: #0d9488;
+
+  /* Backgrounds */
+  --bg-cream: #fefce8;
+  --bg-sky-light: #f0f9ff;
+
+  /* Text */
+  --text-earth: #422006;
+}
+
 html {
   scroll-behavior: smooth;
 }
