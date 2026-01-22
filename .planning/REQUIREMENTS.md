@@ -9,9 +9,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Marketing Content
 
-- [ ] **MKTG-01**: Homepage displays clear value proposition for Ideas Farmer
-- [ ] **MKTG-02**: How it works section explains the process (submit → evaluate → build → revenue share)
-- [ ] **MKTG-03**: Benefits section communicates selective positioning and why users should submit
+- [x] **MKTG-01**: Homepage displays clear value proposition for Ideas Farmer
+- [x] **MKTG-02**: How it works section explains the process (submit → evaluate → build → revenue share)
+- [x] **MKTG-03**: Benefits section communicates selective positioning and why users should submit
 
 ### Submission Flow
 
@@ -59,9 +59,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| MKTG-01 | Phase 2 | Pending |
-| MKTG-02 | Phase 2 | Pending |
-| MKTG-03 | Phase 2 | Pending |
+| MKTG-01 | Phase 2 | Complete |
+| MKTG-02 | Phase 2 | Complete |
+| MKTG-03 | Phase 2 | Complete |
 | SUBM-01 | Phase 3 | Pending |
 | SUBM-02 | Phase 3 | Pending |
 | SUBM-03 | Phase 3 | Pending |

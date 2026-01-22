@@ -9,7 +9,7 @@
 | Phase | Name | Goal | Requirements |
 |-------|------|------|--------------|
 | 1 | Project Setup ✓ | Development environment ready for building marketing site | None (foundational) |
-| 2 | Marketing Site | Visitors understand Ideas Farmer's value and process | MKTG-01, MKTG-02, MKTG-03 |
+| 2 | Marketing Site ✓ | Visitors understand Ideas Farmer's value and process | MKTG-01, MKTG-02, MKTG-03 |
 | 3 | Submission System | Users can safely submit ideas with legal protection | SUBM-01, SUBM-02, SUBM-03, SUBM-04, SUBM-05, SUBM-06 |
 
 ## Phase Details
