@@ -1,7 +1,7 @@
 # Project State
 
 **Project:** Ideas Farmer Marketing Website
-**Current Phase:** 1 (not started)
+**Current Phase:** 2 (not started)
 **Last Updated:** 2026-01-22
 
 ## Project Reference
@@ -10,7 +10,7 @@ See: .planning/PROJECT.md (updated 2026-01-22)
 
 **Core value:** Non-technical people with domain expertise can safely submit their SaaS ideas knowing they'll be protected and paid if Ideas Farmer builds it.
 
-**Current focus:** Phase 1 - Project Setup
+**Current focus:** Phase 2 - Marketing Site
 
 ## Current Position
 
