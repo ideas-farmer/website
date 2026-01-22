@@ -9,7 +9,7 @@
 | Phase | Name | Goal | Requirements |
 |-------|------|------|--------------|
 | 1 | Project Setup ✓ | Development environment ready for building marketing site | None (foundational) |
-| 2 | Marketing Site ✓ | Visitors understand Ideas Farmer's value and process | MKTG-01, MKTG-02, MKTG-03 |
+| 2 | Marketing Site | Visitors understand Ideas Farmer's value and process | MKTG-01, MKTG-02, MKTG-03 |
 | 3 | Submission System | Users can safely submit ideas with legal protection | SUBM-01, SUBM-02, SUBM-03, SUBM-04, SUBM-05, SUBM-06 |
 
 ## Phase Details
@@ -54,12 +54,13 @@ Plans:
 
 **Dependencies:** Phase 1
 
-**Plans:** 1 plan
+**Plans:** 2 plans
 
-**Status:** Complete (2026-01-22)
+**Status:** In Progress (gap closure)
 
 Plans:
 - [x] 02-01-PLAN.md - Build complete marketing landing page with all sections
+- [ ] 02-02-PLAN.md - Farming theme redesign with mascot and icons (gap closure)
 
 ---
 
