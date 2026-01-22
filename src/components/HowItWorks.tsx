@@ -34,13 +34,13 @@ function HowItWorks() {
   }
 
   return (
-    <section id="how-it-works" className="py-24 bg-[var(--bg-cream)]">
+    <section id="how-it-works" className="py-24 bg-[var(--ivory)]">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-earth)] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-[var(--text-dark)] mb-4">
             From Seed to Harvest
           </h2>
-          <p className="text-xl text-[var(--farm-brown-light)] max-w-2xl mx-auto">
+          <p className="text-xl text-[var(--sage)] max-w-2xl mx-auto">
             Your farming journey from idea to income in four simple steps
           </p>
         </div>
@@ -53,20 +53,20 @@ function HowItWorks() {
             >
               {/* Connection line for desktop - styled as growing vine */}
               {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-12 left-full w-full h-1 bg-gradient-to-r from-[var(--farm-green)] via-[var(--farm-green-dark)] to-transparent z-0 opacity-40 rounded-full" />
+                <div className="hidden lg:block absolute top-12 left-full w-full h-1 bg-gradient-to-r from-[var(--forest-green)] via-[var(--sage)] to-transparent z-0 opacity-40 rounded-full" />
               )}
 
-              <div className="relative bg-white rounded-2xl p-6 hover:bg-green-50 transition-colors border-2 border-[var(--farm-green)]/20 hover:border-[var(--farm-green)]/50 shadow-sm hover:shadow-md">
+              <div className="relative bg-white rounded-2xl p-6 hover:bg-[var(--olive-light)]/20 transition-colors border-2 border-[var(--olive)]/30 hover:border-[var(--forest-green)]/50 shadow-sm hover:shadow-md">
                 <div className="mb-4">
                   <FarmIcon type={step.iconType} size={56} />
                 </div>
-                <div className="text-sm font-bold text-[var(--farm-green)] mb-2">
+                <div className="text-sm font-bold text-[var(--forest-green)] mb-2">
                   STEP {step.number}
                 </div>
-                <h3 className="text-xl font-bold text-[var(--text-earth)] mb-3">
+                <h3 className="text-xl font-bold text-[var(--text-dark)] mb-3">
                   {step.title}
                 </h3>
-                <p className="text-[var(--text-earth)] opacity-70 leading-relaxed text-sm">
+                <p className="text-[var(--text-dark)] opacity-70 leading-relaxed text-sm">
                   {step.description}
                 </p>
               </div>
@@ -77,7 +77,7 @@ function HowItWorks() {
         <div className="text-center mt-16">
           <button
             onClick={scrollToSubmit}
-            className="bg-[var(--farm-brown)] hover:bg-[var(--farm-brown-light)] text-white px-8 py-4 rounded-full font-semibold transition-colors shadow-md hover:shadow-lg"
+            className="bg-[var(--sage)] hover:bg-[var(--forest-green)] text-[var(--ivory)] px-8 py-4 rounded-full font-semibold transition-colors shadow-md hover:shadow-lg"
           >
             Plant Your Idea
           </button>

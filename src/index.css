@@ -1,23 +1,34 @@
 @import "tailwindcss";
 
+/* Forest Canopy Theme - Natural earth tones inspired by dense forest environments */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
 :root {
-  /* Earthy farm palette */
-  --farm-green: #22c55e;
-  --farm-green-dark: #16a34a;
-  --farm-brown: #92400e;
-  --farm-brown-light: #a16207;
-  --farm-yellow: #fbbf24;
-  --farm-sky: #0ea5e9;
-  --farm-teal: #0d9488;
+  /* Forest Canopy Color Palette */
+  --forest-green: #2d4a2b;      /* Primary dark green */
+  --sage: #7d8471;              /* Muted green accent */
+  --olive: #a4ac86;             /* Light accent color */
+  --ivory: #faf9f6;             /* Backgrounds */
 
-  /* Backgrounds */
-  --bg-cream: #fefce8;
-  --bg-sky-light: #f0f9ff;
+  /* Derived colors for depth */
+  --forest-green-light: #3d5e3a;
+  --sage-light: #9ba392;
+  --olive-light: #c4cbb0;
+  --moss: #5a6b4a;
 
-  /* Text */
-  --text-earth: #422006;
+  /* Text colors */
+  --text-dark: #1a2e19;
+  --text-medium: #3d5e3a;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Libre Baskerville', Georgia, serif;
 }
