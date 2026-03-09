@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Explosion - Mobile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest-green: #2d4a2b;
+      --forest-green-vibrant: #3a6237;
+      --sage: #7d8471;
+      --sage-vibrant: #8a9b7e;
+      --olive: #a4ac86;
+      --olive-vibrant: #b8c399;
+      --moss: #5a6b4a;
+      --moss-vibrant: #6d8358;
+      --ivory: #faf9f6;
+      --text-dark: #1a2e19;
+      --spring-green: #9bc490;
+      --leaf-bright: #b8d4a8;
+      --sky-blue: #c8dfe8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: var(--ivory);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      width: 375px;
+      margin: 0 auto;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Libre Baskerville', serif;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--leaf-bright) 0%, var(--ivory) 50%, var(--sky-blue) 100%);
+      padding: 2rem 1.5rem;
+    }
+
+    .botanical-decoration {
+      position: absolute;
+      opacity: 0.12;
+    }
+
+    .botanical-left {
+      left: -40px;
+      top: 20%;
+      width: 120px;
+      height: 200px;
+    }
+
+    .botanical-right {
+      right: -35px;
+      bottom: 15%;
+      width: 110px;
+      height: 180px;
+    }
+
+    .content {
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+    }
+
+    .gradient-text {
+      background: linear-gradient(120deg, var(--forest-green-vibrant) 0%, var(--spring-green) 50%, var(--olive-vibrant) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-size: 2.5rem;
+      display: block;
+      margin-top: 0.25rem;
+    }
+
+    .tagline {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--forest-green-vibrant);
+      margin-bottom: 1.25rem;
+    }
+
+    .mascot-container {
+      width: 140px;
+      height: 140px;
+      margin: 1.5rem auto;
+      position: relative;
+    }
+
+    .mascot-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle, var(--spring-green) 0%, transparent 70%);
+      opacity: 0.3;
+      animation: pulse 4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.5; }
+    }
+
+    .description {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      opacity: 0.85;
+      margin-bottom: 2rem;
+      line-height: 1.65;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--forest-green-vibrant) 0%, var(--moss-vibrant) 100%);
+      color: var(--ivory);
+      font-size: 1.15rem;
+      font-weight: 700;
+      padding: 1.25rem 2.75rem;
+      border-radius: 100px;
+      text-decoration: none;
+      box-shadow: 0 8px 16px rgba(58, 98, 55, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .cta-button:active {
+      transform: translateY(-2px);
+    }
+
+    /* TRANSITION */
+    .transition {
+      height: 80px;
+      background: linear-gradient(180deg, var(--sky-blue) 0%, white 100%);
+    }
+
+    /* HOW IT WORKS */
+    .how-it-works {
+      padding: 3rem 1.5rem;
+      background: white;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      background: linear-gradient(120deg, var(--text-dark) 0%, var(--forest-green-vibrant) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-header p {
+      font-size: 1.05rem;
+      color: var(--sage-vibrant);
+      line-height: 1.5;
+    }
+
+    .steps-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      background: linear-gradient(135deg, white 0%, var(--leaf-bright) 100%);
+      border-radius: 24px;
+      padding: 2rem 1.5rem;
+      border: 3px solid var(--olive-vibrant);
+      box-shadow: 0 4px 12px rgba(58, 98, 55, 0.15);
+      transform: rotate(-1deg);
+      transition: all 0.3s ease;
+    }
+
+    .step-card:nth-child(2) { transform: rotate(0.8deg); }
+    .step-card:nth-child(3) { transform: rotate(-0.5deg); }
+    .step-card:nth-child(4) { transform: rotate(1deg); }
+
+    .step-card:active {
+      transform: rotate(0deg) scale(0.98);
+    }
+
+    .step-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--spring-green);
+      opacity: 0.3;
+      line-height: 1;
+      margin-bottom: 0.75rem;
+      text-align: center;
+    }
+
+    .step-icon {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 1.25rem;
+      background: linear-gradient(135deg, var(--forest-green-vibrant), var(--spring-green));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.25rem;
+      box-shadow: 0 6px 12px rgba(58, 98, 55, 0.25);
+    }
+
+    .step-card h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.75rem;
+      text-align: center;
+    }
+
+    .step-card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-dark);
+      opacity: 0.75;
+      text-align: center;
+    }
+
+    /* BENEFITS */
+    .benefits {
+      padding: 3rem 1.5rem;
+      background: linear-gradient(180deg, white 0%, var(--ivory) 50%, var(--leaf-bright) 100%);
+    }
+
+    .benefits-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .benefit-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2.5rem 2rem;
+      border: 4px solid var(--spring-green);
+      box-shadow: 0 5px 15px rgba(155, 196, 144, 0.2);
+      transform: rotate(-1deg);
+      transition: all 0.3s ease;
+    }
+
+    .benefit-card:nth-child(2) { transform: rotate(0.7deg); }
+    .benefit-card:nth-child(3) { transform: rotate(-0.4deg); }
+    .benefit-card:nth-child(4) { transform: rotate(0.9deg); }
+
+    .benefit-card:active {
+      transform: rotate(0deg) scale(0.98);
+    }
+
+    .benefit-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 1.5rem;
+      background: linear-gradient(135deg, var(--spring-green), var(--olive-vibrant));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.75rem;
+      box-shadow: 0 8px 16px rgba(155, 196, 144, 0.3);
+    }
+
+    .benefit-card h3 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .benefit-card p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-dark);
+      opacity: 0.75;
+      text-align: center;
+    }
+
+    .final-cta {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      background: white;
+      border-radius: 32px;
+      border: 4px solid var(--forest-green-vibrant);
+      box-shadow: 0 12px 32px rgba(58, 98, 55, 0.25);
+    }
+
+    .final-cta-mascot {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .final-cta h3 {
+      font-size: 1.75rem;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .final-cta p {
+      font-size: 1.05rem;
+      color: var(--sage-vibrant);
+      margin-bottom: 2rem;
+      line-height: 1.5;
+    }
+
+    .final-cta-button {
+      background: linear-gradient(135deg, var(--forest-green-vibrant) 0%, var(--spring-green) 100%);
+      color: var(--ivory);
+      font-size: 1.25rem;
+      font-weight: 700;
+      padding: 1.5rem 3rem;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(58, 98, 55, 0.3);
+      transition: all 0.3s ease;
+      width: 100%;
+    }
+
+    .final-cta-button:active {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="botanical-decoration botanical-left">
+      <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="40" rx="30" ry="45" fill="#9bc490" opacity="0.8" transform="rotate(-25 60 40)"/>
+        <ellipse cx="70" cy="90" rx="28" ry="42" fill="#b8c399" opacity="0.7" transform="rotate(-15 70 90)"/>
+        <ellipse cx="60" cy="140" rx="29" ry="44" fill="#8a9b7e" opacity="0.75" transform="rotate(-30 60 140)"/>
+        <path d="M 60 0 Q 62 100 60 200" stroke="#3a6237" stroke-width="4" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="botanical-decoration botanical-right">
+      <svg viewBox="0 0 110 180" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="55" cy="35" rx="28" ry="42" fill="#b8d4a8" opacity="0.8" transform="rotate(20 55 35)"/>
+        <ellipse cx="58" cy="80" rx="26" ry="40" fill="#9bc490" opacity="0.7" transform="rotate(25 58 80)"/>
+        <ellipse cx="52" cy="125" rx="27" ry="41" fill="#8a9b7e" opacity="0.75" transform="rotate(15 52 125)"/>
+        <path d="M 55 0 Q 57 90 55 180" stroke="#6d8358" stroke-width="4" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="content">
+      <h1>
+        Turn Your Idea Into
+        <span class="gradient-text">Passive Income</span>
+      </h1>
+
+      <p class="tagline">You have the idea, we have the builders</p>
+
+      <div class="mascot-container">
+        <div class="mascot-glow"></div>
+        <svg width="140" height="140" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="28" rx="32" ry="8" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+          <ellipse cx="50" cy="25" rx="20" ry="12" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+          <circle cx="50" cy="45" r="18" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2.5" />
+          <circle cx="43" cy="42" r="3" fill="#1a2e19" />
+          <circle cx="57" cy="42" r="3" fill="#1a2e19" />
+          <ellipse cx="37" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+          <ellipse cx="63" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+          <path d="M42 50 Q50 58 58 50" stroke="#2d4a2b" stroke-width="2" fill="none" />
+          <path d="M32 62 L35 85 L65 85 L68 62 Q50 58 32 62" fill="#7d8471" stroke="#5a6b4a" stroke-width="2" />
+          <path d="M32 64 Q22 55 18 45" stroke="#faf9f6" stroke-width="8" fill="none" />
+          <circle cx="18" cy="45" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+          <path d="M68 64 Q78 68 82 75" stroke="#faf9f6" stroke-width="8" fill="none" />
+          <circle cx="82" cy="75" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+          <ellipse cx="85" cy="58" rx="4" ry="5" fill="#9bc490" />
+          <ellipse cx="91" cy="58" rx="4" ry="5" fill="#9bc490" />
+        </svg>
+      </div>
+
+      <p class="description">
+        Share your SaaS idea. If we love it, we build it and pay you 25% of every sale — forever.
+      </p>
+
+      <a href="#" class="cta-button">Plant Your Idea</a>
+    </div>
+  </section>
+
+  <div class="transition">
+    <svg viewBox="0 0 375 80" preserveAspectRatio="none" style="width: 100%; height: 100%">
+      <path d="M 0 40 Q 94 15 188 40 T 375 40 L 375 80 L 0 80 Z" fill="white"/>
+    </svg>
+  </div>
+
+  <section class="how-it-works">
+    <div class="section-header">
+      <h2>From Seed to Harvest</h2>
+      <p>Your journey in four simple steps</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-icon">🌱</div>
+        <h3>Plant Your Idea</h3>
+        <p>Share your SaaS idea. Takes just 5 minutes.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-icon">💧</div>
+        <h3>We Nurture It</h3>
+        <p>Our team reviews for market potential.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-icon">🌿</div>
+        <h3>Watch It Grow</h3>
+        <p>We build it into a real product.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-icon">🌾</div>
+        <h3>Reap the Rewards</h3>
+        <p>25% of all revenue. Forever.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div class="section-header">
+      <h2>Why Farm With Us?</h2>
+      <p>We take the risk so you focus on ideas</p>
+    </div>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">🌱</div>
+        <h3>No Upfront Cost</h3>
+        <p>You don't pay anything. We invest our time, resources, and expertise.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">🛡️</div>
+        <h3>Your Idea, Protected</h3>
+        <p>Legal agreement before sharing. Your IP stays protected from day one.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">💰</div>
+        <h3>25% Revenue Share</h3>
+        <p>Passive income from every sale, forever. No caps, no limits.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">⚙️</div>
+        <h3>We Do All The Work</h3>
+        <p>Development, design, launch, marketing. You just collect.</p>
+      </div>
+    </div>
+
+    <div class="final-cta">
+      <svg class="final-cta-mascot" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="50" cy="28" rx="32" ry="8" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+        <circle cx="50" cy="45" r="18" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2.5" />
+        <circle cx="43" cy="42" r="3" fill="#1a2e19" />
+        <circle cx="57" cy="42" r="3" fill="#1a2e19" />
+        <path d="M42 50 Q50 58 58 50" stroke="#2d4a2b" stroke-width="2" fill="none" />
+        <path d="M32 62 L35 85 L65 85 L68 62" fill="#7d8471" stroke="#5a6b4a" stroke-width="2" />
+        <ellipse cx="85" cy="58" rx="4" ry="5" fill="#9bc490" />
+      </svg>
+
+      <h3>Ready to Plant Your Idea?</h3>
+      <p>Join experts turning insights into income</p>
+      <button class="final-cta-button">Plant Your Idea</button>
+    </div>
+  </section>
+
+</body>
+</html>

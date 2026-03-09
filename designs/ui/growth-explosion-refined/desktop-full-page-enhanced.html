@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Explosion - Desktop Enhanced (Continuous Field)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Enhanced vibrant palette */
+      --forest-green: #2d4a2b;
+      --forest-green-vibrant: #3a6237;
+      --sage: #7d8471;
+      --sage-vibrant: #8a9b7e;
+      --olive: #a4ac86;
+      --olive-vibrant: #b8c399;
+      --moss: #5a6b4a;
+      --moss-vibrant: #6d8358;
+      --ivory: #faf9f6;
+      --text-dark: #1a2e19;
+
+      /* New accent colors */
+      --spring-green: #9bc490;
+      --leaf-bright: #b8d4a8;
+      --earth-brown: #6b5d48;
+      --sky-blue: #c8dfe8;
+      --sunrise-gold: #f5d97d;
+      --berry-red: #c67171;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: var(--ivory);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--leaf-bright) 0%, var(--ivory) 30%, var(--sky-blue) 100%);
+    }
+
+    /* Oversized botanical framing with vibrant colors */
+    .botanical-giant-left {
+      position: absolute;
+      left: -150px;
+      top: 10%;
+      width: 500px;
+      height: 700px;
+      opacity: 0.2;
+      z-index: 1;
+    }
+
+    .botanical-giant-right {
+      position: absolute;
+      right: -120px;
+      bottom: 5%;
+      width: 450px;
+      height: 650px;
+      opacity: 0.18;
+      z-index: 1;
+    }
+
+    /* Floating growth particles */
+    .growth-particle {
+      position: absolute;
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .particle-1 {
+      top: 20%;
+      left: 15%;
+      width: 30px;
+      height: 30px;
+      background: radial-gradient(circle, var(--spring-green), var(--olive-vibrant));
+      animation-delay: 0s;
+    }
+
+    .particle-2 {
+      top: 35%;
+      right: 20%;
+      width: 45px;
+      height: 45px;
+      background: radial-gradient(circle, var(--leaf-bright), var(--moss-vibrant));
+      animation-delay: 1.5s;
+    }
+
+    .particle-3 {
+      bottom: 25%;
+      left: 25%;
+      width: 35px;
+      height: 35px;
+      background: radial-gradient(circle, var(--olive-vibrant), var(--sage-vibrant));
+      animation-delay: 3s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.6; }
+      50% { transform: translateY(-30px) scale(1.1); opacity: 0.9; }
+    }
+
+    .content {
+      max-width: 1400px;
+      padding: 4rem 3rem;
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+    }
+
+    .hero-text {
+      flex: 1;
+      max-width: 700px;
+    }
+
+    .hero-visual {
+      flex: 0 0 380px;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 5.5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .gradient-text {
+      background: linear-gradient(120deg, var(--forest-green-vibrant) 0%, var(--spring-green) 50%, var(--olive-vibrant) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-size: 6rem;
+      font-weight: 800;
+      display: block;
+      margin-top: 0.5rem;
+      position: relative;
+    }
+
+    /* Organic vine underline */
+    .gradient-text::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 0;
+      width: 400px;
+      height: 6px;
+      background: linear-gradient(90deg, var(--forest-green-vibrant), var(--spring-green), transparent);
+      border-radius: 3px;
+    }
+
+    .tagline {
+      font-size: 2.25rem;
+      font-weight: 600;
+      color: var(--forest-green-vibrant);
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .description {
+      font-size: 1.5rem;
+      color: var(--text-dark);
+      opacity: 0.85;
+      max-width: 650px;
+      margin-bottom: 3rem;
+      line-height: 1.75;
+    }
+
+    .cta-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--forest-green-vibrant) 0%, var(--moss-vibrant) 100%);
+      color: var(--ivory);
+      font-size: 1.5rem;
+      font-weight: 700;
+      padding: 1.75rem 4.5rem;
+      border-radius: 100px;
+      text-decoration: none;
+      box-shadow:
+        0 10px 20px rgba(58, 98, 55, 0.3),
+        0 20px 40px rgba(58, 98, 55, 0.2);
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-button:hover {
+      background: linear-gradient(135deg, var(--spring-green) 0%, var(--forest-green-vibrant) 100%);
+      transform: translateY(-5px) scale(1.05);
+      box-shadow:
+        0 15px 30px rgba(58, 98, 55, 0.35),
+        0 30px 60px rgba(58, 98, 55, 0.25);
+    }
+
+    /* Vine tendrils with vibrant colors */
+    .vine-decoration {
+      position: absolute;
+      top: -30px;
+      left: -40px;
+      width: 120%;
+      height: 140%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Mascot container with growth scene */
+    .mascot-scene {
+      position: relative;
+      width: 380px;
+      height: 450px;
+    }
+
+    .mascot-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle, var(--spring-green) 0%, transparent 70%);
+      opacity: 0.3;
+      blur: 60px;
+      animation: pulse 4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.1); }
+    }
+
+    .mascot-svg {
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 15px 30px rgba(45, 74, 43, 0.3));
+    }
+
+    /* Growing plants around mascot */
+    .surrounding-plants {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    /* TRANSITION WITH BOTANICAL EXPLOSION */
+    .botanical-transition {
+      height: 200px;
+      position: relative;
+      background: linear-gradient(180deg, var(--sky-blue) 0%, var(--ivory) 50%, white 100%);
+      overflow: hidden;
+    }
+
+    .wave-shape {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* HOW IT WORKS SECTION - ENHANCED WITH CONTINUOUS FIELD */
+    .how-it-works {
+      padding: 6rem 3rem 8rem;
+      background: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Large botanical side growth */
+    .side-botanical-left {
+      position: absolute;
+      left: -100px;
+      top: 20%;
+      width: 300px;
+      height: 500px;
+      opacity: 0.12;
+    }
+
+    .side-botanical-right {
+      position: absolute;
+      right: -80px;
+      bottom: 15%;
+      width: 280px;
+      height: 450px;
+      opacity: 0.1;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 5rem;
+    }
+
+    .section-header h2 {
+      font-size: 4.5rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+      background: linear-gradient(120deg, var(--text-dark) 0%, var(--forest-green-vibrant) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-header p {
+      font-size: 1.75rem;
+      color: var(--sage-vibrant);
+    }
+
+    /* CONTINUOUS GROWTH FIELD - The main visual enhancement */
+    .growth-field-container {
+      position: relative;
+      max-width: 1400px;
+      margin: 0 auto;
+      height: 700px;
+      z-index: 2;
+    }
+
+    /* Field background with soil gradient */
+    .field-ground {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 120px;
+      background: linear-gradient(180deg,
+        rgba(107, 93, 72, 0.2) 0%,
+        rgba(107, 93, 72, 0.4) 50%,
+        rgba(107, 93, 72, 0.6) 100%
+      );
+      border-radius: 80px 80px 0 0;
+      z-index: 1;
+    }
+
+    /* Continuous growth visualization SVG */
+    .continuous-growth-visual {
+      position: absolute;
+      bottom: 50px;
+      left: 0;
+      right: 0;
+      height: 550px;
+      z-index: 2;
+    }
+
+    /* Step cards positioned over the field */
+    .steps-grid-enhanced {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding-top: 60px;
+      z-index: 10;
+    }
+
+    .step-card-enhanced {
+      background: rgba(255, 255, 255, 0.98);
+      border-radius: 32px;
+      padding: 2.5rem 2rem;
+      position: relative;
+      border: 4px solid var(--olive-vibrant);
+      box-shadow:
+        0 5px 15px rgba(58, 98, 55, 0.15),
+        0 15px 35px rgba(58, 98, 55, 0.1);
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform: rotate(-1deg);
+      backdrop-filter: blur(10px);
+      min-height: 320px;
+    }
+
+    .step-card-enhanced:nth-child(1) {
+      transform: rotate(-1.5deg) translateY(40px);
+    }
+
+    .step-card-enhanced:nth-child(2) {
+      transform: rotate(1deg) translateY(20px);
+    }
+
+    .step-card-enhanced:nth-child(3) {
+      transform: rotate(-0.5deg) translateY(0px);
+    }
+
+    .step-card-enhanced:nth-child(4) {
+      transform: rotate(1deg) translateY(-20px);
+    }
+
+    .step-card-enhanced:hover {
+      transform: rotate(0deg) translateY(-15px) scale(1.05);
+      border-color: var(--forest-green-vibrant);
+      border-width: 5px;
+      box-shadow:
+        0 10px 25px rgba(58, 98, 55, 0.25),
+        0 25px 50px rgba(58, 98, 55, 0.2);
+      background: rgba(255, 255, 255, 1);
+    }
+
+    .step-number {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--spring-green);
+      opacity: 0.3;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .step-icon {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 1.5rem;
+      background: linear-gradient(135deg, var(--forest-green-vibrant), var(--spring-green));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      box-shadow: 0 10px 20px rgba(58, 98, 55, 0.25);
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .step-card-enhanced:hover .step-icon {
+      transform: scale(1.3) rotate(-15deg);
+      box-shadow: 0 15px 30px rgba(58, 98, 55, 0.35);
+    }
+
+    .step-card-enhanced h3 {
+      font-size: 1.85rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .step-card-enhanced p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--text-dark);
+      opacity: 0.75;
+      text-align: center;
+    }
+
+    /* Growth animation on hover */
+    @keyframes grow-up {
+      0% { transform: scaleY(0); opacity: 0; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+
+    /* BENEFITS SECTION */
+    .benefits {
+      padding: 6rem 3rem;
+      background: linear-gradient(180deg, white 0%, var(--ivory) 50%, var(--leaf-bright) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Giant botanical centerpiece */
+    .botanical-centerpiece {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 800px;
+      height: 800px;
+      opacity: 0.08;
+      z-index: 1;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+      max-width: 1200px;
+      margin: 0 auto 4rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .benefit-card {
+      background: white;
+      border-radius: 36px;
+      padding: 4rem 3.5rem;
+      position: relative;
+      border: 5px solid var(--spring-green);
+      box-shadow:
+        0 6px 18px rgba(155, 196, 144, 0.2),
+        0 18px 40px rgba(155, 196, 144, 0.15);
+      transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform: rotate(-1.5deg);
+      overflow: visible;
+    }
+
+    .benefit-card:nth-child(2) {
+      transform: rotate(1deg);
+    }
+
+    .benefit-card:nth-child(3) {
+      transform: rotate(0.5deg);
+    }
+
+    .benefit-card:nth-child(4) {
+      transform: rotate(-0.8deg);
+    }
+
+    .benefit-card:hover {
+      transform: rotate(0deg) translateY(-20px) scale(1.03);
+      border-color: var(--forest-green-vibrant);
+      border-width: 6px;
+      box-shadow:
+        0 12px 30px rgba(58, 98, 55, 0.3),
+        0 30px 60px rgba(58, 98, 55, 0.2);
+    }
+
+    .benefit-icon {
+      width: 110px;
+      height: 110px;
+      margin-bottom: 2.5rem;
+      background: linear-gradient(135deg, var(--spring-green), var(--olive-vibrant));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      box-shadow: 0 12px 24px rgba(155, 196, 144, 0.3);
+      transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .benefit-card:hover .benefit-icon {
+      transform: scale(1.4) rotate(-20deg);
+      background: linear-gradient(135deg, var(--forest-green-vibrant), var(--spring-green));
+    }
+
+    .benefit-card h3 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .benefit-card p {
+      font-size: 1.3rem;
+      line-height: 1.8;
+      color: var(--text-dark);
+      opacity: 0.75;
+    }
+
+    /* Growth scene illustration in benefit cards */
+    .benefit-scene {
+      position: absolute;
+      bottom: -50px;
+      right: -40px;
+      width: 200px;
+      height: 200px;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .benefit-card:hover .benefit-scene {
+      opacity: 0.2;
+    }
+
+    /* Final CTA with mascot */
+    .final-cta {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 4rem;
+      background: white;
+      border-radius: 48px;
+      border: 6px solid var(--forest-green-vibrant);
+      box-shadow: 0 20px 50px rgba(58, 98, 55, 0.25);
+      position: relative;
+      z-index: 2;
+    }
+
+    .final-cta-mascot {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 2rem;
+      filter: drop-shadow(0 10px 20px rgba(58, 98, 55, 0.3));
+    }
+
+    .final-cta h3 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .final-cta p {
+      font-size: 1.5rem;
+      color: var(--sage-vibrant);
+      margin-bottom: 3rem;
+    }
+
+    .final-cta-button {
+      background: linear-gradient(135deg, var(--forest-green-vibrant) 0%, var(--spring-green) 100%);
+      color: var(--ivory);
+      font-size: 1.75rem;
+      font-weight: 700;
+      padding: 2rem 5rem;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 15px 35px rgba(58, 98, 55, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .final-cta-button:hover {
+      transform: translateY(-6px) scale(1.08);
+      box-shadow: 0 20px 50px rgba(58, 98, 55, 0.4);
+      background: linear-gradient(135deg, var(--spring-green) 0%, var(--forest-green-vibrant) 100%);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <!-- Giant botanical framing -->
+    <div class="botanical-giant-left">
+      <svg viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg">
+        <!-- Giant fern with vibrant colors -->
+        <ellipse cx="250" cy="120" rx="120" ry="180" fill="#9bc490" opacity="0.8" transform="rotate(-25 250 120)"/>
+        <ellipse cx="280" cy="250" rx="110" ry="170" fill="#b8c399" opacity="0.7" transform="rotate(-15 280 250)"/>
+        <ellipse cx="240" cy="380" rx="115" ry="175" fill="#8a9b7e" opacity="0.75" transform="rotate(-30 240 380)"/>
+        <ellipse cx="270" cy="510" rx="105" ry="165" fill="#9bc490" opacity="0.7" transform="rotate(-20 270 510)"/>
+        <path d="M 250 0 Q 260 350 250 700" stroke="#3a6237" stroke-width="12" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="botanical-giant-right">
+      <svg viewBox="0 0 450 650" xmlns="http://www.w3.org/2000/svg">
+        <!-- Giant monstera leaf -->
+        <path d="M 225 0 Q 380 130 410 325 Q 380 520 225 650 Q 70 520 40 325 Q 70 130 225 0 Z"
+              fill="#b8d4a8" opacity="0.8"/>
+        <path d="M 225 0 L 225 650" stroke="#6d8358" stroke-width="10" fill="none"/>
+        <path d="M 225 120 Q 340 180 225 240" stroke="#6d8358" stroke-width="5" fill="none"/>
+        <path d="M 225 240 Q 110 300 225 360" stroke="#6d8358" stroke-width="5" fill="none"/>
+        <path d="M 225 360 Q 340 420 225 480" stroke="#6d8358" stroke-width="5" fill="none"/>
+      </svg>
+    </div>
+
+    <!-- Growth particles -->
+    <div class="growth-particle particle-1"></div>
+    <div class="growth-particle particle-2"></div>
+    <div class="growth-particle particle-3"></div>
+
+    <div class="content">
+      <div class="hero-text">
+        <h1>
+          Turn Your Idea Into
+          <span class="gradient-text">Passive Income</span>
+        </h1>
+
+        <p class="tagline">You have the idea, we have the builders</p>
+
+        <p class="description">
+          Share your SaaS idea with us. If we love it, we'll build it, launch it, and
+          pay you 25% of every sale — forever. You don't lift a finger.
+        </p>
+
+        <div class="cta-wrapper">
+          <svg class="vine-decoration" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 30 30 Q 60 15 90 40 Q 120 65 150 50 Q 200 25 250 60 Q 300 95 350 80"
+                  stroke="#b8c399" stroke-width="5" fill="none" opacity="0.5"/>
+            <circle cx="90" cy="40" r="12" fill="#9bc490" opacity="0.4"/>
+            <circle cx="250" cy="60" r="14" fill="#b8c399" opacity="0.4"/>
+            <ellipse cx="150" cy="50" rx="8" ry="12" fill="#8a9b7e" opacity="0.4"/>
+          </svg>
+          <a href="#" class="cta-button">Plant Your Idea</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="mascot-scene">
+          <div class="mascot-glow"></div>
+
+          <!-- Farmer Mascot SVG -->
+          <svg class="mascot-svg" width="280" height="280" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Straw Hat -->
+            <ellipse cx="50" cy="28" rx="32" ry="8" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+            <ellipse cx="50" cy="25" rx="20" ry="12" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+            <path d="M30 25 Q50 15 70 25" stroke="#7d8471" stroke-width="2" fill="none" />
+
+            <!-- Face -->
+            <circle cx="50" cy="45" r="18" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2.5" />
+
+            <!-- Eyes -->
+            <circle cx="43" cy="42" r="3" fill="#1a2e19" />
+            <circle cx="57" cy="42" r="3" fill="#1a2e19" />
+            <circle cx="44" cy="41" r="1" fill="white" />
+            <circle cx="58" cy="41" r="1" fill="white" />
+
+            <!-- Eyebrows -->
+            <path d="M39 37 Q43 35 46 37" stroke="#2d4a2b" stroke-width="1.5" fill="none" stroke-linecap="round" />
+            <path d="M54 37 Q57 35 61 37" stroke="#2d4a2b" stroke-width="1.5" fill="none" stroke-linecap="round" />
+
+            <!-- Rosy cheeks -->
+            <ellipse cx="37" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+            <ellipse cx="63" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+
+            <!-- Smile -->
+            <path d="M42 50 Q50 58 58 50" stroke="#2d4a2b" stroke-width="2" fill="none" stroke-linecap="round" />
+
+            <!-- Nose -->
+            <ellipse cx="50" cy="46" rx="2" ry="1.5" fill="#7d8471" opacity="0.5" />
+
+            <!-- Overalls -->
+            <path d="M32 62 L35 85 L65 85 L68 62 Q50 58 32 62" fill="#7d8471" stroke="#5a6b4a" stroke-width="2" />
+            <path d="M38 62 Q50 58 62 62 L62 68 Q50 65 38 68 Z" fill="#2d4a2b" stroke="#1a2e19" stroke-width="1.5" />
+
+            <!-- Straps -->
+            <path d="M40 68 L42 62" stroke="#5a6b4a" stroke-width="3" stroke-linecap="round" />
+            <path d="M60 68 L58 62" stroke="#5a6b4a" stroke-width="3" stroke-linecap="round" />
+
+            <!-- Buttons -->
+            <circle cx="40" cy="68" r="2" fill="#a4ac86" stroke="#7d8471" stroke-width="1" />
+            <circle cx="60" cy="68" r="2" fill="#a4ac86" stroke="#7d8471" stroke-width="1" />
+
+            <!-- Pocket -->
+            <rect x="45" y="72" width="10" height="8" rx="1" fill="#5a6b4a" stroke="#3d5e3a" stroke-width="1" />
+
+            <!-- Left arm waving -->
+            <path d="M32 64 Q22 55 18 45" stroke="#faf9f6" stroke-width="8" fill="none" stroke-linecap="round" />
+            <path d="M32 64 Q22 55 18 45" stroke="#2d4a2b" stroke-width="2" fill="none" stroke-linecap="round" />
+            <circle cx="18" cy="45" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+
+            <!-- Right arm with seedling -->
+            <path d="M68 64 Q78 68 82 75" stroke="#faf9f6" stroke-width="8" fill="none" stroke-linecap="round" />
+            <path d="M68 64 Q78 68 82 75" stroke="#2d4a2b" stroke-width="2" fill="none" stroke-linecap="round" />
+            <circle cx="82" cy="75" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+
+            <!-- Seedling -->
+            <rect x="85" y="68" width="6" height="8" rx="1" fill="#5a6b4a" stroke="#2d4a2b" stroke-width="1" />
+            <ellipse cx="88" cy="68" rx="4" ry="2" fill="#1a2e19" />
+            <path d="M88 68 L88 60" stroke="#2d4a2b" stroke-width="2" stroke-linecap="round" />
+            <ellipse cx="85" cy="58" rx="4" ry="5" fill="#9bc490" />
+            <ellipse cx="91" cy="58" rx="4" ry="5" fill="#9bc490" />
+          </svg>
+
+          <!-- Surrounding plants -->
+          <svg class="surrounding-plants" viewBox="0 0 380 450" xmlns="http://www.w3.org/2000/svg">
+            <!-- Left plants -->
+            <ellipse cx="40" cy="400" rx="25" ry="40" fill="#9bc490" opacity="0.6" transform="rotate(-20 40 400)"/>
+            <ellipse cx="60" cy="420" rx="20" ry="35" fill="#b8c399" opacity="0.5" transform="rotate(15 60 420)"/>
+
+            <!-- Right plants -->
+            <ellipse cx="340" cy="410" rx="28" ry="42" fill="#8a9b7e" opacity="0.6" transform="rotate(25 340 410)"/>
+            <ellipse cx="320" cy="430" rx="22" ry="38" fill="#9bc490" opacity="0.5" transform="rotate(-10 320 430)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTANICAL TRANSITION -->
+  <div class="botanical-transition">
+    <svg class="wave-shape" viewBox="0 0 1400 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 0 100 Q 350 30 700 100 T 1400 100 L 1400 200 L 0 200 Z" fill="white"/>
+      <!-- Floating leaves in wave -->
+      <ellipse cx="200" cy="80" rx="15" ry="25" fill="#9bc490" opacity="0.4" transform="rotate(-30 200 80)"/>
+      <ellipse cx="600" cy="60" rx="18" ry="28" fill="#b8c399" opacity="0.4" transform="rotate(20 600 60)"/>
+      <ellipse cx="1000" cy="85" rx="16" ry="24" fill="#8a9b7e" opacity="0.4" transform="rotate(-15 1000 85)"/>
+    </svg>
+  </div>
+
+  <!-- HOW IT WORKS SECTION - ENHANCED WITH CONTINUOUS GROWTH FIELD -->
+  <section class="how-it-works">
+    <!-- Side botanicals -->
+    <div class="side-botanical-left">
+      <svg viewBox="0 0 300 500" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="150" cy="100" rx="80" ry="120" fill="#9bc490" opacity="0.8" transform="rotate(-25 150 100)"/>
+        <ellipse cx="170" cy="200" rx="75" ry="115" fill="#b8c399" opacity="0.7" transform="rotate(-15 170 200)"/>
+        <ellipse cx="140" cy="300" rx="78" ry="118" fill="#8a9b7e" opacity="0.75" transform="rotate(-30 140 300)"/>
+        <path d="M 150 0 Q 155 250 150 500" stroke="#3a6237" stroke-width="8" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="side-botanical-right">
+      <svg viewBox="0 0 280 450" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="140" cy="100" rx="70" ry="110" fill="#b8d4a8" opacity="0.8" transform="rotate(20 140 100)"/>
+        <ellipse cx="150" cy="220" rx="68" ry="105" fill="#9bc490" opacity="0.7" transform="rotate(25 150 220)"/>
+        <ellipse cx="135" cy="340" rx="72" ry="108" fill="#8a9b7e" opacity="0.75" transform="rotate(15 135 340)"/>
+        <path d="M 140 0 Q 145 225 140 450" stroke="#6d8358" stroke-width="7" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="section-header">
+      <h2>From Seed to Harvest</h2>
+      <p>Your farming journey from idea to income in four simple steps</p>
+    </div>
+
+    <!-- CONTINUOUS GROWTH FIELD VISUALIZATION -->
+    <div class="growth-field-container">
+      <!-- Field ground/soil -->
+      <div class="field-ground"></div>
+
+      <!-- Continuous growth SVG showing progression -->
+      <svg class="continuous-growth-visual" viewBox="0 0 1400 550" xmlns="http://www.w3.org/2000/svg">
+        <!-- Sky gradient background -->
+        <defs>
+          <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#c8dfe8;stop-opacity:0.3" />
+            <stop offset="100%" style="stop-color:#faf9f6;stop-opacity:0" />
+          </linearGradient>
+
+          <linearGradient id="sunriseGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#f5d97d;stop-opacity:0" />
+            <stop offset="50%" style="stop-color:#f5d97d;stop-opacity:0.4" />
+            <stop offset="100%" style="stop-color:#f5d97d;stop-opacity:0" />
+          </linearGradient>
+        </defs>
+
+        <!-- Sky backdrop -->
+        <rect x="0" y="0" width="1400" height="400" fill="url(#skyGradient)" />
+
+        <!-- Sun rising in the background (right side) -->
+        <circle cx="1300" cy="100" r="80" fill="#f5d97d" opacity="0.5" />
+        <circle cx="1300" cy="100" r="60" fill="#f5d97d" opacity="0.7" />
+
+        <!-- Continuous growth path - rising from left to right -->
+        <path d="M 100 500 Q 100 480 120 460 Q 450 420 500 350 Q 550 280 650 250 Q 850 200 950 150 Q 1100 80 1300 50"
+              stroke="#9bc490" stroke-width="8" fill="none" opacity="0.3" stroke-linecap="round" />
+
+        <!-- STAGE 1: SEED (Far Left, Ground Level) -->
+        <g transform="translate(100, 480)">
+          <!-- Seed in soil -->
+          <ellipse cx="0" cy="0" rx="18" ry="25" fill="#6b5d48" stroke="#3a6237" stroke-width="3" />
+          <ellipse cx="0" cy="-5" rx="12" ry="15" fill="#8a9b7e" opacity="0.6" />
+          <!-- Soil mound -->
+          <ellipse cx="0" cy="20" rx="50" ry="15" fill="#6b5d48" opacity="0.4" />
+        </g>
+
+        <!-- Growth line from seed -->
+        <path d="M 100 480 L 100 450" stroke="#3a6237" stroke-width="4" opacity="0.5" />
+
+        <!-- STAGE 2: SPROUT (Left-Center, Starting to Emerge) -->
+        <g transform="translate(450, 390)">
+          <!-- Young sprout -->
+          <path d="M 0 60 L 0 0" stroke="#3a6237" stroke-width="8" stroke-linecap="round" />
+          <!-- First leaves (small) -->
+          <ellipse cx="-15" cy="20" rx="20" ry="35" fill="#9bc490" opacity="0.85" transform="rotate(-30 -15 20)" />
+          <ellipse cx="15" cy="25" rx="18" ry="32" fill="#b8c399" opacity="0.85" transform="rotate(25 15 25)" />
+          <!-- Root system -->
+          <path d="M 0 60 L -20 75 M 0 60 L 20 75 M 0 60 L -10 80 M 0 60 L 10 80"
+                stroke="#6b5d48" stroke-width="3" opacity="0.5" />
+          <!-- Soil -->
+          <ellipse cx="0" cy="70" rx="55" ry="18" fill="#6b5d48" opacity="0.4" />
+        </g>
+
+        <!-- STAGE 3: GROWING PLANT (Center-Right, Medium Height) -->
+        <g transform="translate(850, 220)">
+          <!-- Main stem (taller) -->
+          <path d="M 0 180 Q -5 90 0 0" stroke="#3a6237" stroke-width="12" stroke-linecap="round" />
+          <!-- Multiple leaves (medium) -->
+          <ellipse cx="-35" cy="50" rx="32" ry="55" fill="#9bc490" opacity="0.9" transform="rotate(-35 -35 50)" />
+          <ellipse cx="40" cy="60" rx="30" ry="52" fill="#b8c399" opacity="0.9" transform="rotate(30 40 60)" />
+          <ellipse cx="-30" cy="100" rx="35" ry="58" fill="#b8d4a8" opacity="0.9" transform="rotate(-25 -30 100)" />
+          <ellipse cx="35" cy="110" rx="33" ry="56" fill="#9bc490" opacity="0.9" transform="rotate(28 35 110)" />
+          <ellipse cx="-25" cy="150" rx="30" ry="50" fill="#8a9b7e" opacity="0.9" transform="rotate(-20 -25 150)" />
+          <ellipse cx="28" cy="155" rx="32" ry="52" fill="#b8c399" opacity="0.9" transform="rotate(22 28 155)" />
+          <!-- Root system (more extensive) -->
+          <path d="M 0 180 L -30 205 M 0 180 L 30 205 M 0 180 L -15 210 M 0 180 L 15 210 M 0 180 L -40 200 M 0 180 L 40 200"
+                stroke="#6b5d48" stroke-width="4" opacity="0.5" />
+          <!-- Soil -->
+          <ellipse cx="0" cy="195" rx="70" ry="22" fill="#6b5d48" opacity="0.4" />
+        </g>
+
+        <!-- STAGE 4: FULL HARVEST (Right, Maximum Height) -->
+        <g transform="translate(1200, 80)">
+          <!-- Strong main stem -->
+          <path d="M 0 320 Q -10 160 0 0" stroke="#3a6237" stroke-width="16" stroke-linecap="round" />
+
+          <!-- Abundant foliage (large, colorful) -->
+          <ellipse cx="-50" cy="40" rx="45" ry="75" fill="#9bc490" opacity="0.95" transform="rotate(-40 -50 40)" />
+          <ellipse cx="55" cy="50" rx="42" ry="72" fill="#b8c399" opacity="0.95" transform="rotate(35 55 50)" />
+
+          <ellipse cx="-48" cy="100" rx="48" ry="78" fill="#b8d4a8" opacity="0.95" transform="rotate(-32 -48 100)" />
+          <ellipse cx="52" cy="110" rx="46" ry="76" fill="#9bc490" opacity="0.95" transform="rotate(30 52 110)" />
+
+          <ellipse cx="-45" cy="170" rx="50" ry="80" fill="#8a9b7e" opacity="0.95" transform="rotate(-28 -45 170)" />
+          <ellipse cx="48" cy="180" rx="48" ry="78" fill="#b8c399" opacity="0.95" transform="rotate(32 48 180)" />
+
+          <ellipse cx="-40" cy="240" rx="45" ry="75" fill="#9bc490" opacity="0.95" transform="rotate(-25 -40 240)" />
+          <ellipse cx="45" cy="250" rx="43" ry="73" fill="#b8d4a8" opacity="0.95" transform="rotate(28 45 250)" />
+
+          <!-- Harvest fruits/flowers -->
+          <circle cx="-35" cy="80" r="12" fill="#f5d97d" opacity="0.8" />
+          <circle cx="40" cy="90" r="12" fill="#f5d97d" opacity="0.8" />
+          <circle cx="-30" cy="150" r="12" fill="#f5d97d" opacity="0.8" />
+          <circle cx="38" cy="160" r="12" fill="#f5d97d" opacity="0.8" />
+          <circle cx="0" cy="120" r="14" fill="#f5d97d" opacity="0.9" />
+
+          <!-- Extensive root system -->
+          <path d="M 0 320 L -45 355 M 0 320 L 45 355 M 0 320 L -25 365 M 0 320 L 25 365 M 0 320 L -60 345 M 0 320 L 60 345 M 0 320 L -35 370 M 0 320 L 35 370"
+                stroke="#6b5d48" stroke-width="5" opacity="0.5" />
+
+          <!-- Soil (largest) -->
+          <ellipse cx="0" cy="350" rx="90" ry="28" fill="#6b5d48" opacity="0.4" />
+        </g>
+
+        <!-- Decorative smaller plants filling the field -->
+        <ellipse cx="250" cy="470" rx="18" ry="30" fill="#9bc490" opacity="0.5" transform="rotate(-15 250 470)" />
+        <ellipse cx="600" cy="420" rx="20" ry="35" fill="#b8c399" opacity="0.5" transform="rotate(20 600 420)" />
+        <ellipse cx="950" cy="330" rx="22" ry="38" fill="#8a9b7e" opacity="0.5" transform="rotate(-10 950 330)" />
+
+        <!-- Grass tufts along the ground -->
+        <path d="M 150 500 Q 150 490 155 480" stroke="#9bc490" stroke-width="3" opacity="0.4" />
+        <path d="M 180 500 Q 180 490 175 480" stroke="#b8c399" stroke-width="3" opacity="0.4" />
+        <path d="M 320 490 Q 320 480 325 470" stroke="#9bc490" stroke-width="3" opacity="0.4" />
+        <path d="M 550 460 Q 550 450 555 440" stroke="#b8d4a8" stroke-width="3" opacity="0.4" />
+        <path d="M 750 400 Q 750 390 755 380" stroke="#9bc490" stroke-width="3" opacity="0.4" />
+        <path d="M 1050 300 Q 1050 290 1055 280" stroke="#b8c399" stroke-width="3" opacity="0.4" />
+      </svg>
+
+      <!-- Step cards overlay on top of the growth field -->
+      <div class="steps-grid-enhanced">
+        <!-- Step 1 -->
+        <div class="step-card-enhanced">
+          <div class="step-number">01</div>
+          <div class="step-icon">🌱</div>
+          <h3>Plant Your Idea</h3>
+          <p>Share your SaaS idea with us. Tell us about the problem it solves and who it helps.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card-enhanced">
+          <div class="step-number">02</div>
+          <div class="step-icon">💧</div>
+          <h3>We Nurture It</h3>
+          <p>Our team reviews every submission. We look for ideas with real market potential.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card-enhanced">
+          <div class="step-number">03</div>
+          <div class="step-icon">🌿</div>
+          <h3>Watch It Grow</h3>
+          <p>Our developers build your idea into a real product. Design, code, infrastructure — all handled.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-card-enhanced">
+          <div class="step-number">04</div>
+          <div class="step-icon">🌾</div>
+          <h3>Reap the Rewards</h3>
+          <p>Once launched, you receive 25% of all revenue. No cap, no expiration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section class="benefits">
+    <!-- Giant botanical centerpiece -->
+    <div class="botanical-centerpiece">
+      <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="400" cy="400" r="350" fill="none" stroke="#9bc490" stroke-width="20" opacity="0.3"/>
+        <ellipse cx="400" cy="200" rx="150" ry="220" fill="#b8c399" opacity="0.5" transform="rotate(0 400 200)"/>
+        <ellipse cx="600" cy="400" rx="150" ry="220" fill="#9bc490" opacity="0.5" transform="rotate(90 600 400)"/>
+        <ellipse cx="400" cy="600" rx="150" ry="220" fill="#8a9b7e" opacity="0.5" transform="rotate(180 400 600)"/>
+        <ellipse cx="200" cy="400" rx="150" ry="220" fill="#b8d4a8" opacity="0.5" transform="rotate(270 200 400)"/>
+      </svg>
+    </div>
+
+    <div class="section-header">
+      <h2>Why Farm With Us?</h2>
+      <p>We take on all the risk so you can focus on what you do best — having great ideas</p>
+    </div>
+
+    <div class="benefits-grid">
+      <!-- Benefit 1 -->
+      <div class="benefit-card">
+        <div class="benefit-icon">🌱</div>
+        <h3>No Upfront Cost</h3>
+        <p>You don't pay anything. We invest our time, resources, and expertise to bring your idea to life.</p>
+
+        <!-- Growth scene -->
+        <svg class="benefit-scene" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="150" rx="60" ry="90" fill="#9bc490" transform="rotate(-15 100 150)"/>
+          <ellipse cx="120" cy="170" rx="50" ry="80" fill="#b8c399" transform="rotate(10 120 170)"/>
+        </svg>
+      </div>
+
+      <!-- Benefit 2 -->
+      <div class="benefit-card">
+        <div class="benefit-icon">🛡️</div>
+        <h3>Your Idea, Protected</h3>
+        <p>Sign a legal agreement before sharing details. Your intellectual property stays protected from day one.</p>
+
+        <svg class="benefit-scene" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="150" rx="58" ry="88" fill="#8a9b7e" transform="rotate(-20 100 150)"/>
+          <ellipse cx="115" cy="165" rx="48" ry="78" fill="#9bc490" transform="rotate(15 115 165)"/>
+        </svg>
+      </div>
+
+      <!-- Benefit 3 -->
+      <div class="benefit-card">
+        <div class="benefit-icon">💰</div>
+        <h3>25% Revenue Share</h3>
+        <p>Earn passive income from every sale, forever. No caps, no limits — your idea, your ongoing reward.</p>
+
+        <svg class="benefit-scene" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="150" rx="62" ry="92" fill="#b8c399" transform="rotate(-10 100 150)"/>
+          <ellipse cx="110" cy="160" rx="52" ry="82" fill="#b8d4a8" transform="rotate(20 110 160)"/>
+        </svg>
+      </div>
+
+      <!-- Benefit 4 -->
+      <div class="benefit-card">
+        <div class="benefit-icon">⚙️</div>
+        <h3>We Do All The Work</h3>
+        <p>Development, design, launch, marketing — we handle everything. You just collect your share.</p>
+
+        <svg class="benefit-scene" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="150" rx="65" ry="95" fill="#9bc490" transform="rotate(-25 100 150)"/>
+          <ellipse cx="125" cy="175" rx="55" ry="85" fill="#8a9b7e" transform="rotate(5 125 175)"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Final CTA with mascot -->
+    <div class="final-cta">
+      <svg class="final-cta-mascot" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="50" cy="28" rx="32" ry="8" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+        <ellipse cx="50" cy="25" rx="20" ry="12" fill="#a4ac86" stroke="#2d4a2b" stroke-width="2" />
+        <circle cx="50" cy="45" r="18" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2.5" />
+        <circle cx="43" cy="42" r="3" fill="#1a2e19" />
+        <circle cx="57" cy="42" r="3" fill="#1a2e19" />
+        <ellipse cx="37" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+        <ellipse cx="63" cy="48" rx="4" ry="2.5" fill="#c67171" opacity="0.6" />
+        <path d="M42 50 Q50 58 58 50" stroke="#2d4a2b" stroke-width="2" fill="none" />
+        <path d="M32 62 L35 85 L65 85 L68 62 Q50 58 32 62" fill="#7d8471" stroke="#5a6b4a" stroke-width="2" />
+        <path d="M32 64 Q22 55 18 45" stroke="#faf9f6" stroke-width="8" fill="none" />
+        <circle cx="18" cy="45" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+        <path d="M68 64 Q78 68 82 75" stroke="#faf9f6" stroke-width="8" fill="none" />
+        <circle cx="82" cy="75" r="5" fill="#faf9f6" stroke="#2d4a2b" stroke-width="2" />
+        <rect x="85" y="68" width="6" height="8" rx="1" fill="#5a6b4a" />
+        <ellipse cx="85" cy="58" rx="4" ry="5" fill="#9bc490" />
+        <ellipse cx="91" cy="58" rx="4" ry="5" fill="#9bc490" />
+      </svg>
+
+      <h3>Ready to Plant Your Idea?</h3>
+      <p>Join other domain experts who have turned their insights into passive income streams</p>
+      <button class="final-cta-button">Plant Your Idea</button>
+    </div>
+  </section>
+
+</body>
+</html>

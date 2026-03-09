@@ -1,0 +1,372 @@
+{
+  "colors": {
+    "primary": {
+      "forest-green": {
+        "value": "#2d4a2b",
+        "description": "Original primary brand color - grounded, trustworthy",
+        "usage": "Primary text, base elements"
+      },
+      "forest-green-vibrant": {
+        "value": "#3a6237",
+        "description": "Enhanced vibrant forest green",
+        "usage": "Primary CTAs, headings, strong emphasis"
+      },
+      "spring-green": {
+        "value": "#9bc490",
+        "description": "NEW - Fresh spring growth color",
+        "usage": "Vibrant accents, growth indicators, energy"
+      }
+    },
+    "secondary": {
+      "sage": {
+        "value": "#7d8471",
+        "description": "Original sage - muted sophistication",
+        "usage": "Secondary text, de-emphasized elements"
+      },
+      "sage-vibrant": {
+        "value": "#8a9b7e",
+        "description": "Enhanced vibrant sage",
+        "usage": "Secondary accents, headings"
+      },
+      "olive": {
+        "value": "#a4ac86",
+        "description": "Original olive - light growth accent",
+        "usage": "Light accents, subtle highlights"
+      },
+      "olive-vibrant": {
+        "value": "#b8c399",
+        "description": "Enhanced vibrant olive",
+        "usage": "Borders, light backgrounds, hover states"
+      }
+    },
+    "accent": {
+      "moss": {
+        "value": "#5a6b4a",
+        "description": "Original moss - depth variation",
+        "usage": "Depth, variation, mascot elements"
+      },
+      "moss-vibrant": {
+        "value": "#6d8358",
+        "description": "Enhanced vibrant moss",
+        "usage": "Gradient endpoints, energetic accents"
+      },
+      "leaf-bright": {
+        "value": "#b8d4a8",
+        "description": "NEW - Bright fresh leaf color",
+        "usage": "Light backgrounds, gradients, botanical illustrations"
+      },
+      "sky-blue": {
+        "value": "#c8dfe8",
+        "description": "NEW - Soft sky complement",
+        "usage": "Background gradients, atmospheric depth"
+      },
+      "sunrise-gold": {
+        "value": "#f5d97d",
+        "description": "NEW - Warm sunrise accent (optional use)",
+        "usage": "Warmth highlights, celebration moments"
+      },
+      "berry-red": {
+        "value": "#c67171",
+        "description": "NEW - Rosy berry accent",
+        "usage": "Mascot cheeks, warm human touches"
+      }
+    },
+    "neutral": {
+      "ivory": {
+        "value": "#faf9f6",
+        "description": "Warm off-white background",
+        "usage": "Primary background, card backgrounds"
+      },
+      "white": {
+        "value": "#ffffff",
+        "description": "Pure white",
+        "usage": "Card backgrounds, contrast surfaces"
+      },
+      "text-dark": {
+        "value": "#1a2e19",
+        "description": "Primary text color - deep forest",
+        "usage": "Body text, headings"
+      }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "heading": {
+        "value": "'Libre Baskerville', serif",
+        "description": "Serif font for headings",
+        "weights": ["400", "700"]
+      },
+      "body": {
+        "value": "'Source Sans 3', sans-serif",
+        "description": "Sans-serif for body text",
+        "weights": ["400", "500", "600", "700"]
+      }
+    },
+    "sizes": {
+      "desktop": {
+        "hero-main": {
+          "value": "5.5rem",
+          "lineHeight": "1.1",
+          "usage": "Hero main headline"
+        },
+        "hero-gradient": {
+          "value": "6rem",
+          "lineHeight": "1",
+          "usage": "Hero gradient emphasis text"
+        },
+        "hero-tagline": {
+          "value": "2.25rem",
+          "lineHeight": "1.3",
+          "usage": "Hero tagline"
+        },
+        "hero-description": {
+          "value": "1.5rem",
+          "lineHeight": "1.75",
+          "usage": "Hero description paragraph"
+        },
+        "section-heading": {
+          "value": "4.5rem",
+          "lineHeight": "1.2",
+          "usage": "Section main headings"
+        },
+        "section-subheading": {
+          "value": "1.75rem",
+          "lineHeight": "1.5",
+          "usage": "Section subheadings/descriptions"
+        },
+        "card-heading": {
+          "value": "2rem",
+          "lineHeight": "1.3",
+          "usage": "Card titles (steps, benefits)"
+        },
+        "card-body": {
+          "value": "1.15rem",
+          "lineHeight": "1.75",
+          "usage": "Card body text"
+        }
+      },
+      "tablet": {
+        "hero-main": {
+          "value": "3.5rem",
+          "lineHeight": "1.1"
+        },
+        "hero-gradient": {
+          "value": "4rem",
+          "lineHeight": "1"
+        },
+        "hero-tagline": {
+          "value": "1.75rem",
+          "lineHeight": "1.3"
+        },
+        "section-heading": {
+          "value": "3rem",
+          "lineHeight": "1.2"
+        },
+        "card-heading": {
+          "value": "1.75rem",
+          "lineHeight": "1.3"
+        }
+      },
+      "mobile": {
+        "hero-main": {
+          "value": "2.25rem",
+          "lineHeight": "1.15"
+        },
+        "hero-gradient": {
+          "value": "2.5rem",
+          "lineHeight": "1"
+        },
+        "hero-tagline": {
+          "value": "1.15rem",
+          "lineHeight": "1.3"
+        },
+        "section-heading": {
+          "value": "2rem",
+          "lineHeight": "1.2"
+        },
+        "card-heading": {
+          "value": "1.4rem",
+          "lineHeight": "1.3"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "section-padding": {
+      "desktop": "6rem",
+      "tablet": "4rem",
+      "mobile": "3rem",
+      "description": "Vertical padding for major sections"
+    },
+    "card-padding": {
+      "desktop": "3rem 2.5rem",
+      "tablet": "2.5rem 2rem",
+      "mobile": "2rem 1.5rem",
+      "description": "Internal card padding"
+    },
+    "element-gap": {
+      "desktop": "3rem",
+      "tablet": "2rem",
+      "mobile": "1.5rem",
+      "description": "Gap between grid items"
+    }
+  },
+  "borderRadius": {
+    "button": "100px",
+    "card-large": {
+      "desktop": "36px",
+      "tablet": "32px",
+      "mobile": "28px"
+    },
+    "card-medium": {
+      "desktop": "32px",
+      "tablet": "28px",
+      "mobile": "24px"
+    },
+    "icon": "50%"
+  },
+  "shadows": {
+    "button-default": {
+      "value": "0 10px 20px rgba(58, 98, 55, 0.3), 0 20px 40px rgba(58, 98, 55, 0.2)",
+      "description": "Primary button shadow"
+    },
+    "button-hover": {
+      "value": "0 15px 30px rgba(58, 98, 55, 0.35), 0 30px 60px rgba(58, 98, 55, 0.25)",
+      "description": "Primary button hover shadow"
+    },
+    "card-default": {
+      "value": "0 5px 15px rgba(58, 98, 55, 0.15), 0 15px 35px rgba(58, 98, 55, 0.1)",
+      "description": "Step card shadow"
+    },
+    "card-hover": {
+      "value": "0 10px 25px rgba(58, 98, 55, 0.25), 0 25px 50px rgba(58, 98, 55, 0.2)",
+      "description": "Step card hover shadow"
+    },
+    "benefit-card-default": {
+      "value": "0 6px 18px rgba(155, 196, 144, 0.2), 0 18px 40px rgba(155, 196, 144, 0.15)",
+      "description": "Benefit card shadow"
+    },
+    "benefit-card-hover": {
+      "value": "0 12px 30px rgba(58, 98, 55, 0.3), 0 30px 60px rgba(58, 98, 55, 0.2)",
+      "description": "Benefit card hover shadow"
+    }
+  },
+  "gradients": {
+    "hero-background": {
+      "value": "linear-gradient(135deg, #b8d4a8 0%, #faf9f6 30%, #c8dfe8 100%)",
+      "description": "Hero section background gradient"
+    },
+    "text-emphasis": {
+      "value": "linear-gradient(120deg, #3a6237 0%, #9bc490 50%, #b8c399 100%)",
+      "description": "Gradient for emphasis text"
+    },
+    "button-primary": {
+      "value": "linear-gradient(135deg, #3a6237 0%, #6d8358 100%)",
+      "description": "Primary button gradient"
+    },
+    "button-primary-hover": {
+      "value": "linear-gradient(135deg, #9bc490 0%, #3a6237 100%)",
+      "description": "Primary button hover gradient (reversed)"
+    },
+    "card-background": {
+      "value": "linear-gradient(135deg, #ffffff 0%, #b8d4a8 100%)",
+      "description": "Step card background gradient"
+    },
+    "icon-background": {
+      "value": "linear-gradient(135deg, #3a6237, #9bc490)",
+      "description": "Icon circle gradient"
+    },
+    "benefits-section-background": {
+      "value": "linear-gradient(180deg, #ffffff 0%, #faf9f6 50%, #b8d4a8 100%)",
+      "description": "Benefits section background gradient"
+    }
+  },
+  "animations": {
+    "pulse": {
+      "duration": "4s",
+      "timing": "ease-in-out",
+      "iteration": "infinite",
+      "description": "Gentle pulsing glow effect for mascot"
+    },
+    "float": {
+      "duration": "6s",
+      "timing": "ease-in-out",
+      "iteration": "infinite",
+      "description": "Floating particles animation"
+    },
+    "hover-lift": {
+      "duration": "0.3s",
+      "timing": "ease",
+      "transform": "translateY(-5px) scale(1.05)",
+      "description": "Button hover lift effect"
+    },
+    "card-hover": {
+      "duration": "0.4s",
+      "timing": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "transform": "rotate(0deg) translateY(-15px) scale(1.05)",
+      "description": "Card hover with bounce easing"
+    },
+    "icon-hover": {
+      "duration": "0.4s",
+      "timing": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "transform": "scale(1.3) rotate(-15deg)",
+      "description": "Icon scale and rotation on card hover"
+    }
+  },
+  "botanical": {
+    "opacity": {
+      "background-decoration": "0.12 - 0.2",
+      "floating-particles": "0.6 - 0.9 (animated)",
+      "card-roots": "0.35 - 0.6 (on hover)",
+      "description": "Opacity values for botanical decorative elements"
+    },
+    "sizes": {
+      "giant-botanical": {
+        "desktop": "500px x 700px",
+        "tablet": "250px x 400px",
+        "mobile": "120px x 200px",
+        "description": "Large framing botanical illustrations"
+      },
+      "floating-particles": {
+        "desktop": "30px - 45px diameter",
+        "description": "Animated growth particles"
+      },
+      "card-roots": {
+        "desktop": "180px x 70px",
+        "description": "Root systems extending from cards"
+      }
+    }
+  },
+  "mascot": {
+    "sizes": {
+      "hero": {
+        "desktop": "280px",
+        "tablet": "200px",
+        "mobile": "140px"
+      },
+      "mini-hover": {
+        "desktop": "80px",
+        "description": "Small mascot appearing on card hover"
+      },
+      "final-cta": {
+        "desktop": "150px",
+        "tablet": "120px",
+        "mobile": "100px"
+      }
+    },
+    "colors": {
+      "hat": "#a4ac86",
+      "face": "#faf9f6",
+      "overalls": "#7d8471",
+      "shirt": "#2d4a2b",
+      "cheeks": "#c67171",
+      "seedling": "#9bc490",
+      "description": "Mascot component colors"
+    }
+  },
+  "breakpoints": {
+    "desktop": "1440px",
+    "tablet": "768px",
+    "mobile": "375px"
+  }
+}
